@@ -1,5 +1,7 @@
 # This the website for my lab10
 
+[go to the other page](https://aranr-ucsd.github.io/cse29-site/hello.md)
+
 ## Hello, I'm Aran.
 
 *This is italics*
