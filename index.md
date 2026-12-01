@@ -1,3 +1,9 @@
+<style>
+  body {
+    cursor: url(''), auto;
+  }
+</style>
+
 # This the website for my lab10
 
 [Click here go to the other page](https://aranr-ucsd.github.io/cse29-site/hello)
