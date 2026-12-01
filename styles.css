@@ -1,4 +1,0 @@
-body {
-  /* Replace %23ff0055 with your desired hex color (keep %23 instead of #) */
-  cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://w3.org' width='24' height='24' viewBox='0 0 24 24'><path fill='%23ff0055' stroke='%23ffffff' stroke-width='1.5' d='M5.5 3.21V20.8c0 .45.54.67.85.35l4.86-4.86a.5.5 0 0 1 .35-.15h6.87a.5.5 0 0 0 .35-.85L6.35 2.85a.5.5 0 0 0-.85.35Z'/></svg>") 4 3, auto;
-}
