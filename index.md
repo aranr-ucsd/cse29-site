@@ -1,6 +1,6 @@
-#This the website for my lab10
+# This the website for my lab10
 
-##Hello, I'm Aran.
+## Hello, I'm Aran.
 
 *This is italics*
 
