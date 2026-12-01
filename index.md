@@ -10,7 +10,7 @@
 
 ## Hello, I'm Aran.
 
-*This is italics*
+*Your cursor is now a tomato*
 
 **This is bold**
 
