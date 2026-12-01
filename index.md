@@ -1,1 +1,32 @@
-Hello, I'm Aran.
+#This the website for my lab10
+
+##Hello, I'm Aran.
+
+*This is italics*
+
+**This is bold**
+
+
+
+[Link to google.com](https://www.google.com/)
+
+![Image](https://upload.wikimedia.org/wikipedia/commons/4/43/Cute_dog.jpg)
+
+> Dog above
+
+* thing 1
+* thing 2
+* thing 3
+
+1. This is a numbered list
+2. hi
+3. hello
+
+---
+
+`printf("Hello!");`
+
+```
+# bigger codeblock
+this could be code
+```
