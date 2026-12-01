@@ -1,6 +1,6 @@
 # This the website for my lab10
 
-[go to the other page](https://aranr-ucsd.github.io/cse29-site/hello.md)
+[go to the other page](https://aranr-ucsd.github.io/cse29-site/hello)
 
 ## Hello, I'm Aran.
 
