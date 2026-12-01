@@ -1,6 +1,6 @@
 <style>
   body {
-    cursor: url('/tomato.png'), auto;
+    cursor: url('tomatosquished.png'), auto;
   }
 </style>
 
